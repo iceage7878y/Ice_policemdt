@@ -1,0 +1,13 @@
+{
+  "version": "1.0.2",
+  "changelog": [
+    "Danish and English language (Config.Locale)",
+    "Verbal warnings, suspended sentences, licence points and suspensions",
+    "Fine notices and verdicts as an item",
+    "Court with judges, prosecutors and law firms",
+    "Bodycam / dashcam log",
+    "Duty roster and announcements",
+    "Public wanted notices and ANPR on wanted drivers",
+    "Phone app for LB Phone or your own phone"
+  ]
+}
