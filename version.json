@@ -1,13 +1,9 @@
 {
-  "version": "1.0.2",
+  "version": "1.1.0",
   "changelog": [
-    "Danish and English language (Config.Locale)",
-    "Verbal warnings, suspended sentences, licence points and suspensions",
-    "Fine notices and verdicts as an item",
-    "Court with judges, prosecutors and law firms",
-    "Bodycam / dashcam log",
-    "Duty roster and announcements",
-    "Public wanted notices and ANPR on wanted drivers",
-    "Phone app for LB Phone or your own phone"
+    "Tabs: open several pages, citizens and cases side by side (max 8)",
+    "Collapsible menu categories",
+    "Click your profile to open My profile, click the logo to go to the overview",
+    "Overview button in the header and the Alt+H shortcut"
   ]
 }
