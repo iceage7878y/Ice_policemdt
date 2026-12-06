@@ -1,9 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "changelog": [
-    "Tabs: open several pages, citizens and cases side by side (max 8)",
-    "Collapsible menu categories",
-    "Click your profile to open My profile, click the logo to go to the overview",
-    "Overview button in the header and the Alt+H shortcut"
+    "Profile settings: remember tabs and last page, profile card at the top, opacity slider and tablet size slider",
+    "All commands renamed to English: /available, /apply, /setupcamera, /wanted and mdthire",
+    "Added EXPORTS.md; README is now in English"
   ]
 }
